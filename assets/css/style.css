@@ -880,8 +880,9 @@ main { display: block; }
   padding: 65px 40px 63px 70px;
   border-radius: 16px;
   overflow: hidden;
-  /* правая часть фото с автобусом обрезана в самом файле: в кадре табло, знаки и пешеход */
-  background: #2a3a48 url("../img/hero-icrosswalk.jpg") 50% 18% / cover no-repeat;
+  /* ночное фото установки iCrossWalk: табло «ПЕШЕХОД», знак, проекция перехода и пешеход —
+     кадр смещён вправо, чтобы на узких экранах в нём оставались табло и пешеход */
+  background: #1a2128 url("../img/hero-icrosswalk.jpg?v=2") 70% 50% / cover no-repeat;
   box-shadow: 0 24px 60px rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
@@ -1375,7 +1376,7 @@ main { display: block; }
   .ru-map { --t: min(50.2px, 100cqw / 22.3); margin-left: calc(var(--t) * 1); }
 
 
-  .product-hero { background-size: cover; background-position: center; }
+  .product-hero { background-size: cover; background-position: 70% 50%; }
   .spin { grid-template-columns: 1fr; margin-left: 0; margin-right: 0; }
   .spin__media { aspect-ratio: 723 / 644; }
   .spin__body { padding: 40px 32px 44px; }
